@@ -1,0 +1,262 @@
+body {
+    background-color: #e4edf5;
+    color: #1c2f40;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+nav {
+    height: 62px;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    border-bottom: 1px solid #c7d6e4;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img {
+    width: 95px;
+    height: auto;
+    display: block;
+}
+
+.menu-nav,
+.acoes-menu-nav {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.menu-nav a,
+.acoes-menu-nav a {
+    text-decoration: none;
+    color: #163f6b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.busca {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.busca input {
+    padding: 9px 12px;
+    border-radius: 8px;
+    border: 1px solid #c7d6e4;
+    background-color: #ffffff;
+    outline: none;
+}
+
+.busca button {
+    padding: 9px 14px;
+    background-color: #16856d;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px;
+    gap: 30px;
+    background: linear-gradient(135deg, #c3c3e4, #dfeaf5);
+    margin: 24px auto;
+    max-width: 1200px;
+    border-radius: 18px;
+    border: 1px solid #c7d6e4;
+}
+
+.texto-banner {
+    flex: 1;
+    max-width: 450px;
+    text-align: left;
+}
+
+.imagem-banner {
+    flex: 1;
+    width: 100%;
+}
+
+.imagem-banner img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.texto-banner h1 {
+    font-size: 2.6em;
+    color: #163f6b;
+    margin-bottom: 12px;
+}
+
+.texto-banner p {
+    font-size: 1.1em;
+    margin-bottom: 18px;
+    color: #4d6275;
+}
+
+.texto-banner a {
+    text-decoration: none;
+    display: inline-block;
+    color: #fff;
+    background-color: #16856d;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.categorias,
+.produtos,
+.promocoes {
+    padding: 20px;
+    margin: 20px;
+}
+
+.categorias-container,
+.produtos-container,
+.promocoes-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.categoria, .produto, .promocao {
+    text-align: center;
+    padding: 18px;
+    border-radius: 14px;
+    background-color: #ffffff;
+    border: 1px solid #c7d6e4;
+    width: 230px;
+    box-shadow: 0 6px 18px rgba(22, 63, 107, 0.10);
+}
+
+.categoria img,
+.produto img,
+.promocao img {
+    width: 100%;
+    max-width: 110px;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 12px;
+}
+
+.categorias h2,
+.produtos h2,
+.promocoes h2 {
+    font-size: 1.9em;
+    color: #163f6b;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.categoria h3,
+.produto h3,
+.promocao h3 {
+    font-size: 1.2em;
+    color: #1c2f40;
+    margin: 10px 0;
+}
+
+.produto p,
+.promocao p {
+    color: #4d6275;
+    font-size: 0.92em;
+    line-height: 1.4;
+    min-height: 38px;
+    margin: 0 0 10px;
+}
+
+.preco {
+    display: block;
+    font-size: 1.15em;
+    font-weight: 700;
+    color: #163f6b;
+    margin: 10px 0 14px;
+}
+
+.btn-carrinho {
+    display: inline-block;
+    background-color: #16856d;
+    cursor: pointer;
+    margin-top: 0;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    transition: 0.3s ease;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.btn-carrinho:hover {
+    background-color: #0f6a57;
+    transform: translateY(-2px);
+}
+
+footer {
+    background-color: #163f6b;
+    color: #ffffff;
+    margin-top: 40px;
+}
+
+.sobre {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.contato {
+    max-width: 500px;
+}
+
+
+.redes-sociais {
+    text-align: right;
+}
+
+.contato h6 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #d7e5f2;
+}
+
+.redes-sociais h3 {
+    margin: 0 0 12px 0;
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.redes-sociais a {
+    text-decoration: none;
+    color: #d7e5f2;
+    margin-left: 14px;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.redes-sociais a:hover {
+    color: #ffffff;
+}
